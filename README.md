@@ -20,6 +20,8 @@ Mechanical engineer with an MSc in Mechatronics & Robotics from Politecnico di M
 | [**Bio-Inspired Soft Gripper**](https://yigitermuhammedtuncer-beep.github.io/gripper.html) | A single-servo, tendon-driven soft gripper with cast silicone fingers that holds mushrooms without bruising. | CAD, silicone casting |
 | [**Topology Optimization of an EV Hub Carrier**](https://yigitermuhammedtuncer-beep.github.io/topology-ev.html) | Hub carrier for a Shell Eco-marathon car, optimized for six load cases: about 47% lighter while meeting camber and toe stiffness targets. | HyperWorks, OptiStruct |
 | [**Electric Wheelchair Retrofit Kit**](https://yigitermuhammedtuncer-beep.github.io/wheelchair.html) (BSc capstone) | A kit that turns a manual wheelchair electric in under 20 seconds per side. | Siemens NX, FEA, 3D printing |
+| [**TEKNOFEST Robotaxi, SPARK Team**](https://yigitermuhammedtuncer-beep.github.io/spark-robotaxi.html) | Mechanical design team of a fully autonomous vehicle: structural parts and the outer body. The team finished 6th of 30. | Mechanical design, CAD |
+| [**Reverse-Engineered Mini Refrigerator**](https://yigitermuhammedtuncer-beep.github.io/fridge.html) | Took a compact fridge apart, measured every part by hand and rebuilt it as a parametric CAD assembly, then ran a static analysis on the compressor connecting rod. | CAD, FEA |
 
 ## Tools
 
