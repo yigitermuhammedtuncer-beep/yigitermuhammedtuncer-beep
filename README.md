@@ -31,11 +31,4 @@ Mechanical engineer with an MSc in Mechatronics & Robotics from Politecnico di M
 
 **Programming & AI**
 
-![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge) ![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=for-the-badge) ![MATLAB / Simulink](https://img.shields.io/badge/MATLAB_%2F_Simulink-161b22?style=for-the-badge) ![LabVIEW](https://img.shields.io/badge/LabVIEW-161b22?style=for-the-badge) ![Arduino](https://img.shields.io/badge/Arduino-161b22?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-161b22?style=for-the-badge) 
-
-## Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yigitermuhammedtuncer-beep/yigitermuhammedtuncer-beep/output/snake-dark.svg">
-  <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/yigitermuhammedtuncer-beep/yigitermuhammedtuncer-beep/output/snake.svg">
-</picture>
+![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge) ![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=for-the-badge) ![MATLAB / Simulink](https://img.shields.io/badge/MATLAB_%2F_Simulink-161b22?style=for-the-badge) ![LabVIEW](https://img.shields.io/badge/LabVIEW-161b22?style=for-the-badge) ![Arduino](https://img.shields.io/badge/Arduino-161b22?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-161b22?style=for-the-badge)
